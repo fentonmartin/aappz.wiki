@@ -30,8 +30,8 @@
 * [setToast(CharSequence message)](https://github.com/fentonmartin/aappz/wiki/ToastZ#settoastcharsequence-message)
 
 ### ViewZ
-[getValue(EditText editText)](https://github.com/fentonmartin/aappz/wiki/ViewZ#getvalueedittext-edittext)
-[getValueBoolean(EditText editText)](https://github.com/fentonmartin/aappz/wiki/ViewZ#getvaluebooleanedittext-edittext)
-[getValueInt(EditText editText)](https://github.com/fentonmartin/aappz/wiki/ViewZ#getvalueintedittext-edittext)
-[setViewEnabled(View view, boolean isEnabled)](https://github.com/fentonmartin/aappz/wiki/ViewZ#setviewenabledview-view-boolean-isenabled)
-[hideKeyboard(View view)](setViewEnabled(View view, boolean isEnabled))
+* [getValue(EditText editText)](https://github.com/fentonmartin/aappz/wiki/ViewZ#getvalueedittext-edittext)
+* [getValueBoolean(EditText editText)](https://github.com/fentonmartin/aappz/wiki/ViewZ#getvaluebooleanedittext-edittext)
+* [getValueInt(EditText editText)](https://github.com/fentonmartin/aappz/wiki/ViewZ#getvalueintedittext-edittext)
+* [setViewEnabled(View view, boolean isEnabled)](https://github.com/fentonmartin/aappz/wiki/ViewZ#setviewenabledview-view-boolean-isenabled)
+* [hideKeyboard(View view)](setViewEnabled(View view, boolean isEnabled))
