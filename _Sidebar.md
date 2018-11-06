@@ -34,4 +34,4 @@
 * [getValueBoolean(EditText editText)](https://github.com/fentonmartin/aappz/wiki/ViewZ#getvaluebooleanedittext-edittext)
 * [getValueInt(EditText editText)](https://github.com/fentonmartin/aappz/wiki/ViewZ#getvalueintedittext-edittext)
 * [setViewEnabled(View view, boolean isEnabled)](https://github.com/fentonmartin/aappz/wiki/ViewZ#setviewenabledview-view-boolean-isenabled)
-* [hideKeyboard(View view)](setViewEnabled(View view, boolean isEnabled))
+* [hideKeyboard(View view)](https://github.com/fentonmartin/aappz/wiki/ViewZ#hidekeyboardview-view)
