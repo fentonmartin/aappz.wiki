@@ -5,6 +5,17 @@ public void setDefaultUncaughtException(Class activity) {
     }
 ```
 
+### getRootException(Throwable exception)
+```
+public static Throwable getRootException(Throwable exception) {
+        Throwable rootException = exception;
+        while (rootException.getCause() != null) {
+            rootException = rootException.getCause();
+        }
+        return rootException;
+    }
+```
+
 ### handleUncaughtException(Throwable e, Class activity)
 ```
 private void handleUncaughtException(Throwable e, Class activity) {
@@ -21,17 +32,6 @@ private void handleUncaughtException(Throwable e, Class activity) {
 
         finish();
         System.exit(2);
-    }
-```
-
-### getRootException(Throwable exception)
-```
-public static Throwable getRootException(Throwable exception) {
-        Throwable rootException = exception;
-        while (rootException.getCause() != null) {
-            rootException = rootException.getCause();
-        }
-        return rootException;
     }
 ```
 
