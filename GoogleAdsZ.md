@@ -43,6 +43,18 @@ public void adsGoogleBanner(String unitId, int id) {
         }
     }
 ```
+### adsGoogleBanner(String unitId, int id, AdListener listener)
+```
+public void adsGoogleBanner(String unitId, int id) {
+        MobileAds.initialize(this, unitId);
+
+        AdView mAdView = findViewById(id);
+        if (mAdView != null) {
+            mAdView.loadAd(new AdRequest.Builder().build());
+            mAdView.setAdListener(listener);
+        }
+    }
+```
 ### adsGoogleInterstitial(final String unitId)
 ```
 public void adsGoogleInterstitial(final String unitId) {
@@ -75,6 +87,17 @@ public void adsGoogleInterstitial(final String unitId) {
                 	adsGoogleInterstitial(unitId);
                 }
             });
+        }
+    }
+```
+### adsGoogleInterstitial(String unitId, AdListener listener)
+```
+public void adsGoogleInterstitial(final String unitId) {
+        mInterstitialAd = new InterstitialAd(getApplicationContext());
+        mInterstitialAd.setAdUnitId(unitId);
+        if (mInterstitialAd != null) {
+            mInterstitialAd.loadAd(new AdRequest.Builder().build());
+            mInterstitialAd.setAdListener(listener);
         }
     }
 ```
@@ -128,6 +151,12 @@ public void adsGoogleVideo(final String unitId) {
                 adsGoogleVideoLoad(unitId);
             }
         });
+        adsGoogleVideoLoad(unitId);
+    }
+```
+public void adsGoogleVideo(String unitId, RewardedVideoAdListener listener) {
+        mRewardedVideoAd = MobileAds.getRewardedVideoAdInstance(getApplicationContext());
+        mRewardedVideoAd.setRewardedVideoAdListener(listener;
         adsGoogleVideoLoad(unitId);
     }
 ```
