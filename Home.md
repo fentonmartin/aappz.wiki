@@ -101,8 +101,11 @@ Don't forget permissions on AndroidManifest.xml
 
 ### GoogleAdsZ
 * [adsGoogleBanner(String unitId, int id)](https://github.com/fentonmartin/aappz/wiki/GoogleAdsZ#adsgooglebannerstring-unitid-int-id)
+* [adsGoogleBanner(String unitId, int id, AdListener listener)](https://github.com/fentonmartin/aappz/wiki/GoogleAdsZ#adsgooglebannerstring-unitid-int-id-adlistener-listener)
 * [adsGoogleInterstitial(final String unitId)](https://github.com/fentonmartin/aappz/wiki/GoogleAdsZ#adsgoogleinterstitialfinal-string-unitid)
+* [adsGoogleInterstitial(String unitId, AdListener listener)](https://github.com/fentonmartin/aappz/wiki/GoogleAdsZ#adsgoogleinterstitialstring-unitid-adlistener-listener)
 * [adsGoogleInterstitialShow()](https://github.com/fentonmartin/aappz/wiki/GoogleAdsZ#adsgoogleinterstitialshow)
 * [adsGoogleVideo(final String unitId)](https://github.com/fentonmartin/aappz/wiki/GoogleAdsZ#adsgooglevideofinal-string-unitid)
+* [public void adsGoogleVideo(String unitId, RewardedVideoAdListener listener)](https://github.com/fentonmartin/aappz/wiki/GoogleAdsZ#adsgooglevideostring-unitid-rewardedvideoadlistener-listener)
 * [adsGoogleVideoLoad(String unitId)](https://github.com/fentonmartin/aappz/wiki/GoogleAdsZ#adsgooglevideoloadstring-unitid)
 * [adsGoogleVideoShow()](https://github.com/fentonmartin/aappz/wiki/GoogleAdsZ#adsgooglevideoshow)
