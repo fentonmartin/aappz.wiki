@@ -1,3 +1,10 @@
+You can directly use any functions with:
+```
+MainActivity extends ActivityZ {...}
+```
+
+***
+
 ### ActionBarZ
 * setActionBar
 * setActionBar(boolean isMain)

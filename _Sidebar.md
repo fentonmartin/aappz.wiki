@@ -35,3 +35,27 @@
 * [getValueInt(EditText editText)](https://github.com/fentonmartin/aappz/wiki/ViewZ#getvalueintedittext-edittext)
 * [setViewEnabled(View view, boolean isEnabled)](https://github.com/fentonmartin/aappz/wiki/ViewZ#setviewenabledview-view-boolean-isenabled)
 * [hideKeyboard(View view)](https://github.com/fentonmartin/aappz/wiki/ViewZ#hidekeyboardview-view)
+
+***
+
+### DateZ
+* [getDatetime()](https://github.com/fentonmartin/aappz/wiki/DateZ#getdatetime)
+* [getDatetime(String pattern)](https://github.com/fentonmartin/aappz/wiki/DateZ#getdatetimestring-pattern)
+* [getDatetimeSimple()](https://github.com/fentonmartin/aappz/wiki/DateZ#getdatetimesimple)
+* [getTimestamp()](https://github.com/fentonmartin/aappz/wiki/DateZ#gettimestamp)
+* [getTimestampString()](https://github.com/fentonmartin/aappz/wiki/DateZ#gettimestampstring)
+* [getTimestampTime(long timestamp)](https://github.com/fentonmartin/aappz/wiki/DateZ#gettimestamptimelong-timestamp)
+* [getTimestampTime(String timestamp)](https://github.com/fentonmartin/aappz/wiki/DateZ#gettimestamptimestring-timestamp)
+* [getTimestampTime(String pattern, long timestamp)](https://github.com/fentonmartin/aappz/wiki/DateZ#gettimestamptimestring-pattern-long-timestamp)
+* [getTimestampTime(String pattern, String timestamp)](https://github.com/fentonmartin/aappz/wiki/DateZ#gettimestamptimestring-pattern-string-timestamp)
+
+### TextZ
+* [isEmailValid(String email)](https://github.com/fentonmartin/aappz/wiki/TextZ#isemailvalidstring-email)
+* [isPasswordValid(String password, int min)](https://github.com/fentonmartin/aappz/wiki/TextZ#ispasswordvalidstring-password-int-min)
+* [isTextMatch(String text1, String text2)](https://github.com/fentonmartin/aappz/wiki/TextZ#istextmatchstring-text1-string-text2)
+* [isTextContain(String text, String contain)](https://github.com/fentonmartin/aappz/wiki/TextZ#istextcontainstring-text-string-contain)
+* [getNumberClear(String number)](https://github.com/fentonmartin/aappz/wiki/TextZ#getnumberclearstring-number)
+* [getNumberFormat(String number)](https://github.com/fentonmartin/aappz/wiki/TextZ#getnumberformatstring-number)
+* [getNumberRandom()](https://github.com/fentonmartin/aappz/wiki/TextZ#getnumberrandom)
+* [setFormatMoney(String number)](https://github.com/fentonmartin/aappz/wiki/TextZ#setformatmoneystring-number)
+* [setFormatName(String name)](https://github.com/fentonmartin/aappz/wiki/TextZ#setformatnamestring-name)
