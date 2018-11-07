@@ -59,3 +59,21 @@
 * [getNumberRandom()](https://github.com/fentonmartin/aappz/wiki/TextZ#getnumberrandom)
 * [setFormatMoney(String number)](https://github.com/fentonmartin/aappz/wiki/TextZ#setformatmoneystring-number)
 * [setFormatName(String name)](https://github.com/fentonmartin/aappz/wiki/TextZ#setformatnamestring-name)
+
+***
+
+### FirebaseZ
+* [firebaseLog(String type, String log)](https://github.com/fentonmartin/aappz/wiki/FirebaseZ#firebaselogstring-type-string-log)
+* [firebaseLog(String event, String type, String log)](https://github.com/fentonmartin/aappz/wiki/FirebaseZ#firebaselogstring-event-string-type-string-log)
+* [firebaseScreen()](https://github.com/fentonmartin/aappz/wiki/FirebaseZ#firebasescreen)
+* [firebaseProperty(String property, String type)](https://github.com/fentonmartin/aappz/wiki/FirebaseZ#firebasepropertystring-property-string-type)
+
+***
+
+### GoogleAdsZ
+* [adsGoogleBanner(String unitId, int id)](https://github.com/fentonmartin/aappz/wiki/GoogleAdsZ#adsgooglebannerstring-unitid-int-id)
+* [adsGoogleInterstitial(final String unitId)](https://github.com/fentonmartin/aappz/wiki/GoogleAdsZ#adsgoogleinterstitialfinal-string-unitid)
+* [adsGoogleInterstitialShow()](https://github.com/fentonmartin/aappz/wiki/GoogleAdsZ#adsgoogleinterstitialshow)
+* [adsGoogleVideo(final String unitId)](https://github.com/fentonmartin/aappz/wiki/GoogleAdsZ#adsgooglevideofinal-string-unitid)
+* [adsGoogleVideoLoad(String unitId)](https://github.com/fentonmartin/aappz/wiki/GoogleAdsZ#adsgooglevideoloadstring-unitid)
+* [adsGoogleVideoShow()](https://github.com/fentonmartin/aappz/wiki/GoogleAdsZ#adsgooglevideoshow)
