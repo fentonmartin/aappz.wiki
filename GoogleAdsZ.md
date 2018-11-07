@@ -154,6 +154,8 @@ public void adsGoogleVideo(final String unitId) {
         adsGoogleVideoLoad(unitId);
     }
 ```
+### adsGoogleVideo(String unitId, RewardedVideoAdListener listener)
+```
 public void adsGoogleVideo(String unitId, RewardedVideoAdListener listener) {
         mRewardedVideoAd = MobileAds.getRewardedVideoAdInstance(getApplicationContext());
         mRewardedVideoAd.setRewardedVideoAdListener(listener;
