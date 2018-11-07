@@ -1,3 +1,16 @@
+You can directly use FirebaseZ functions with:
+```
+MainActivity extends AappZ {...}
+```
+Don't forget permissions on AndroidManifest.xml
+```
+<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+<uses-permission android:name="android.permission.INTERNET" />
+<uses-permission android:name="android.permission.WAKE_LOCK" />
+```
+
+***
+
 ### firebaseLog(String type, String log)
 ```
 public void firebaseLog(String type, String log) {
