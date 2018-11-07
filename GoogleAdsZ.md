@@ -1,3 +1,16 @@
+You can directly use GoogleAdsZ functions with:
+```
+MainActivity extends AappZ {...}
+```
+Don't forget permissions on AndroidManifest.xml
+```
+<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+<uses-permission android:name="android.permission.INTERNET" />
+<uses-permission android:name="android.permission.WAKE_LOCK" />
+```
+
+***
+
 ### adsGoogleBanner(String unitId, int id)
 ```
 public void adsGoogleBanner(String unitId, int id) {
