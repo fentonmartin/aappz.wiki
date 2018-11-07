@@ -1,0 +1,134 @@
+### adsGoogleBanner(String unitId, int id)
+```
+public void adsGoogleBanner(String unitId, int id) {
+        MobileAds.initialize(this, unitId);
+
+        AdView mAdView = findViewById(id);
+        if (mAdView != null) {
+            mAdView.loadAd(new AdRequest.Builder().build());
+            mAdView.setAdListener(new AdListener() {
+                @Override
+                public void onAdLoaded() {
+                }
+
+                @Override
+                public void onAdFailedToLoad(int errorCode) {
+                }
+
+                @Override
+                public void onAdOpened() {
+                }
+
+                @Override
+                public void onAdLeftApplication() {
+                }
+
+                @Override
+                public void onAdClosed() {
+                }
+            });
+        }
+    }
+```
+### adsGoogleInterstitial(final String unitId)
+```
+public void adsGoogleInterstitial(final String unitId) {
+        mInterstitialAd = new InterstitialAd(getApplicationContext());
+        mInterstitialAd.setAdUnitId(unitId);
+        if (mInterstitialAd != null) {
+            mInterstitialAd.loadAd(new AdRequest.Builder().build());
+            mInterstitialAd.setAdListener(new AdListener() {
+                @Override
+                public void onAdLoaded() {
+                }
+
+                @Override
+                public void onAdFailedToLoad(int errorCode) {
+                    adsGoogleInterstitial(unitId);
+                }
+
+                @Override
+                public void onAdOpened() {
+                	adsGoogleInterstitial(unitId);
+                }
+
+                @Override
+                public void onAdLeftApplication() {
+                    adsGoogleInterstitial(unitId);
+                }
+
+                @Override
+                public void onAdClosed() {
+                	adsGoogleInterstitial(unitId);
+                }
+            });
+        }
+    }
+```
+### adsGoogleInterstitialShow()
+```
+public void adsGoogleInterstitialShow() {
+        if (mInterstitialAd != null && mInterstitialAd.isLoaded()) {
+            mInterstitialAd.show();
+        }
+    }
+```
+### adsGoogleVideo(final String unitId)
+```
+public void adsGoogleVideo(final String unitId) {
+        mRewardedVideoAd = MobileAds.getRewardedVideoAdInstance(getApplicationContext());
+        mRewardedVideoAd.setRewardedVideoAdListener(new RewardedVideoAdListener() {
+            @Override
+            public void onRewardedVideoAdLoaded() {
+            }
+
+            @Override
+            public void onRewardedVideoAdOpened() {
+            }
+
+            @Override
+            public void onRewardedVideoStarted() {
+            }
+
+            @Override
+            public void onRewardedVideoAdClosed() {
+                adsGoogleVideoLoad(unitId);
+            }
+
+            @Override
+            public void onRewarded(RewardItem rewardItem) {
+                adsGoogleVideoLoad(unitId);
+            }
+
+            @Override
+            public void onRewardedVideoAdLeftApplication() {
+                adsGoogleVideoLoad(unitId);
+            }
+
+            @Override
+            public void onRewardedVideoAdFailedToLoad(int i) 
+                adsGoogleVideoLoad(unitId);
+            }
+
+            @Override
+            public void onRewardedVideoCompleted() {onRewardedVideoCompleted");
+                adsGoogleVideoLoad(unitId);
+            }
+        });
+        adsGoogleVideoLoad(unitId);
+    }
+```
+### adsGoogleVideoLoad(String unitId)
+```
+public void adsGoogleVideoLoad(String unitId) {
+        mRewardedVideoAd.loadAd(unitId, new PublisherAdRequest.Builder().build());
+    }
+```
+### adsGoogleVideoShow()
+```
+public void adsGoogleVideoShow() {
+        if (mRewardedVideoAd.isLoaded()) {
+            mRewardedVideoAd.show();
+        }
+    }
+```
